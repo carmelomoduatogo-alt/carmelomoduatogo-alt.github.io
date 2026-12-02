@@ -8,12 +8,55 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.slide-in {
+  animation-duration: 3s;
+  animation-name: slide-in;
+  animation-iteration-count: 3;
+  animation-direction: alternate;
+}
+@keyframes slide-in {
+  from {
+    translate: 150vw 0;
+    scale: 200% 1;
+  }
+
+  to {
+    translate: 0 0;
+    scale: 100% 1;
+  }
+}
+img {
+  animation-duration: 1.9s;
+  animation-name: slide-in;
+}
+p {
+  animation-duration: 1.9s;
+  animation-name: slide-in;
+}
+
+@keyframes slide-in {
+  from {
+    translate: 150vw 0;
+    scale: 200% 1;
+  }
+
+  to {
+    translate: 0 0;
+    scale: 100% 1;
+  }
+}
 body{
 	background-color: #c9b290;
 	font-family:"Cormorant Garamond", serif ;
 }
 #disclaimer{
 	background-color:#5b7c99;
+}
+
+@keyframes glow {
+	0% {background-color: lemonchiffon;}
+	100%	{ background-color: gold;}
 }
 
 .submenu {
