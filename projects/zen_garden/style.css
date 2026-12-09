@@ -31,8 +31,8 @@ img {
   animation-name: slide-in;
 }
 .card img{ 
-   width: 35%;
-   height:35%;
+   width: 45%;
+   height:45%;
 }
 p {
   animation-duration: 1.9s;
@@ -71,4 +71,9 @@ body{
 .menu-item:focus-within .submenu {
     display: block;
 }
-
+.card-list{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+column-gap: 35px;
+row-gap: 15px;
+}
