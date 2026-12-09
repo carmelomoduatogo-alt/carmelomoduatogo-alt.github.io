@@ -30,6 +30,10 @@ img {
   animation-duration: 1.9s;
   animation-name: slide-in;
 }
+.card img{ 
+   width: 35%;
+   height:35%;
+}
 p {
   animation-duration: 1.9s;
   animation-name: slide-in;
